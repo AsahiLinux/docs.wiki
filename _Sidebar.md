@@ -1,1 +1,1 @@
-* [Asahi Linux Documentation](https://asahilinux.org/docs/)
+The Wiki has moved! Please visit our new [documentation website](https://asahilinux.org/docs/).
